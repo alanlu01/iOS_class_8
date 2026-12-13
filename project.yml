@@ -1,0 +1,31 @@
+name: ClockRows
+targets:
+  ClockRows:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources: [ClockRows]
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.alanlu01.ClockRows
+      GENERATE_INFOPLIST_FILE: YES
+      INFOPLIST_KEY_UILaunchScreen_Generation: YES
+      INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+      SWIFT_VERSION: "5.0"
+  ClockRowsUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources: [ClockRowsUITests]
+    dependencies:
+      - target: ClockRows
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.alanlu01.ClockRowsUITests
+      GENERATE_INFOPLIST_FILE: YES
+      SWIFT_VERSION: "5.0"
+schemes:
+  ClockRows:
+    build:
+      targets:
+        ClockRows: all
+    test:
+      targets: [ClockRowsUITests]
